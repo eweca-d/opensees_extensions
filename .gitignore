@@ -1,0 +1,29 @@
+# Build outputs
+build/
+out/
+x64/
+CMakeUserPresets.json
+compile_commands.json
+
+# IDE / cache
+.vs/
+.cache/
+__pycache__/
+*.py[cod]
+*.user
+
+# Logs
+*.log
+
+# Validation outputs
+**/validation/*.json
+
+# Environments & package caches
+.venv/
+.venv-*/
+.conan_home/
+
+# OS files (Windows / macOS AppleDouble)
+.DS_Store
+Thumbs.db
+._*
